@@ -1,0 +1,6 @@
+.DS_Store
+.idea
+.agent-shell
+*.log
+tmp/
+
